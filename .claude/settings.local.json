@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" init)",
+      "Bash(gh repo create:*)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" remote add origin https://github.com/your-username/ProyectosSaltaCompra.git)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" add .)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" remote set-url origin https://github.com/IVillanueva770/ProyectosSaltaCompra.git)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" push -u origin master)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" lfs track \"*.csv\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" add .gitattributes)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" lfs track)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" status)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" push origin master)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" rm --cached -r .)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" commit -m \"Update .gitignore to exclude CSV files - removed large CSV files from tracking\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" lfs ls-files)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" rm .gitattributes)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" commit -m \"Remove Git LFS configuration - CSV files are now ignored\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" log --oneline -5)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" reset --hard HEAD~3)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" add .gitignore)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" commit -m \"Update .gitignore to exclude CSV files\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" push origin master --force)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" checkout --orphan clean-start)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" commit -m \"Initial commit: ProyectosSaltaCompra monorepo (no CSV files)\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" rm \"25-07 mails julio/plantillas.csv\" \"25-07 mails julio/sysmail_allitems_202507141349.csv\" \"25-08 automatizacion iddi/Registro de Expedientes - SPC - IDDI Proveedores.csv\" \"25-08 automatizacion iddi/iddi_todos.csv\" \"25-08 automatizacion iddi/nuevo formato.csv\" \"25-08 automatizacion iddi/registro_mapeado.csv\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" rm \"25-08 automatizacion iddi/tramitesContrataciones\"/*.csv)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" commit -m \"Remove all CSV files to avoid large file issues\")",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" branch -M master)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" status --ignored)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" log --oneline)",
+      "Bash(git -C \"C:\\Users\\Nacho\\Desktop\\ProyectosSaltaCompra\" checkout 3e52f19 -- \"25-07 mails julio/plantillas.csv\" \"25-07 mails julio/sysmail_allitems_202507141349.csv\" \"25-08 automatizacion iddi/Registro de Expedientes - SPC - IDDI Proveedores.csv\" \"25-08 automatizacion iddi/iddi_todos.csv\" \"25-08 automatizacion iddi/nuevo formato.csv\" \"25-08 automatizacion iddi/registro_mapeado.csv\")",
+      "Bash(rmdir:*)",
+      "Bash(rm:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": []
+  }
+}
