@@ -7,7 +7,7 @@ import sys
 import os
 
 # Add modules to path
-sys.path.append(os.path.join(os.path.dirname(__file__), 'modules'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'modules'))
 
 from csv_processor import CSVProcessor
 from document_downloader_minimal import DocumentDownloader
@@ -21,12 +21,12 @@ def test_with_real_data():
     # Test Module 1: CSV Processing with real data
     print("[TEST] Module 1 - Processing real CSV data...")
     
-    processor = CSVProcessor(log_file_path="logs/integration_test.csv")
+    processor = CSVProcessor(log_file_path="../logs/integration_test.csv")
     
     # Test structure validation on actual files
-    actual_csv_path = "iddi_todos.csv"
-    new_format_path = "nuevo formato.csv"
-    registry_path = "Registro de Expedientes - SPC - IDDI Proveedores.csv"
+    actual_csv_path = "../data/iddi_todos.csv"
+    new_format_path = "../data/nuevo formato.csv"
+    registry_path = "../data/Registro de Expedientes - SPC - IDDI Proveedores.csv"
     
     try:
         # Process the consolidated IDDI data
@@ -69,7 +69,7 @@ def test_with_real_data():
     # Test Module 4: Document Downloader structure
     print("[TEST] Module 4 - Testing document processing structure...")
     
-    downloader = DocumentDownloader(log_file_path="logs/integration_test.csv")
+    downloader = DocumentDownloader(log_file_path="../logs/integration_test.csv")
     
     try:
         if os.path.exists(actual_csv_path):

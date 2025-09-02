@@ -3,7 +3,16 @@
     "allow": [
       "Bash(python tests:*)",
       "Bash(pip install:*)",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(mkdir:*)",
+      "Bash(move \"Registro de Expedientes - SPC - IDDI Proveedores.csv\" data )",
+      "Bash(move \"nuevo formato.csv\" data )",
+      "Bash(move \"iddi_todos.csv\" data )",
+      "Bash(move \"registro_mapeado.csv\" data)",
+      "Bash(mv:*)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(rm:*)"
     ],
     "deny": []
   }

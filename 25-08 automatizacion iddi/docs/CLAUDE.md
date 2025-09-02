@@ -78,12 +78,12 @@ Folder Creation → Google Sheets Update → Logging
 
 ### **Input Files**
 - `tramitesContrataciones/Bandeja de entrada XX-YYYY.csv`: Historical monthly data (348 records)
-- `Registro de Expedientes - SPC - IDDI Proveedores.csv`: Provider registry (1,091 providers)
-- `nuevo formato.csv`: New IDDI format for structure validation
+- `data/Registro de Expedientes - SPC - IDDI Proveedores.csv`: Provider registry (1,091 providers)
+- `data/nuevo formato.csv`: New IDDI format for structure validation
 
 ### **Output Files**  
-- `iddi_todos.csv`: Consolidated IDDI data
-- `registro_mapeado.csv`: Final mapped registry with process data
+- `data/iddi_todos.csv`: Consolidated IDDI data
+- `data/registro_mapeado.csv`: Final mapped registry with process data
 - `logs/`: Structured error logs in CSV format
 
 ### **Google Integration Targets**
@@ -100,7 +100,7 @@ python tests/test_csv_processor.py
 python tests/test_document_downloader_working.py
 
 # Integration test with real data  
-python integration_test.py
+python scripts/integration_test.py
 ```
 
 ### **Dependencies**
@@ -111,7 +111,7 @@ pip install -r requirements.txt
 
 ### **Historical Processing (Jupyter)**
 ```bash
-jupyter notebook proceso_resumido.ipynb
+jupyter notebook notebooks/proceso_resumido.ipynb
 ```
 
 ## 🔧 Technical Decisions Made
